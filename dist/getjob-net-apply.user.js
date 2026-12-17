@@ -78,68 +78,68 @@ globalThis.__gjLoadPdfLib=function(){
       var MIN_TEXT_CHARS = 20;
       var SECTIONS = [
         {
-          title: "\u57FA\u672C\u4FE1\u606F",
+          title: "基本信息",
           fields: [
-            { key: "name", label: "\u59D3\u540D" },
-            { key: "idNo", label: "\u8BC1\u4EF6\u53F7", placeholder: "\u8EAB\u4EFD\u8BC1\u6216\u62A4\u7167\u53F7" },
-            { key: "gender", label: "\u6027\u522B", options: ["\u7537", "\u5973"] },
-            { key: "birthday", label: "\u51FA\u751F\u65E5\u671F", picker: "date" },
-            { key: "phone", label: "\u624B\u673A", local: true },
-            { key: "email", label: "\u90AE\u7BB1", local: true },
-            { key: "years", label: "\u5DE5\u4F5C\u5E74\u9650", placeholder: "\u4F8B\u5982 9\u5E74" },
-            { key: "jobStatus", label: "\u6C42\u804C\u72B6\u6001", options: ["\u5728\u804C", "\u79BB\u804C", "\u5728\u6821"] }
+            { key: "name", label: "姓名" },
+            { key: "idNo", label: "证件号", placeholder: "身份证或护照号" },
+            { key: "gender", label: "性别", options: ["男", "女"] },
+            { key: "birthday", label: "出生日期", picker: "date" },
+            { key: "phone", label: "手机", local: true },
+            { key: "email", label: "邮箱", local: true },
+            { key: "years", label: "工作年限", placeholder: "例如 9年" },
+            { key: "jobStatus", label: "求职状态", options: ["在职", "离职", "在校"] }
           ]
         },
         {
-          title: "\u6559\u80B2\u7ECF\u5386",
-          note: "\u5199\u6700\u9AD8\u5B66\u5386\u90A3\u4E00\u6BB5\u3002\u7B80\u5386\u53EA\u6709\u5E74\u4EFD\u65F6\uFF0C\u5165\u5B66\u6309 9 \u6708\u3001\u6BD5\u4E1A\u6309 6 \u6708\uFF0C\u53EF\u4EE5\u6539",
+          title: "教育经历",
+          note: "写最高学历那一段。简历只有年份时，入学按 9 月、毕业按 6 月，可以改",
           fields: [
-            { key: "school", label: "\u5B66\u6821" },
-            { key: "degree", label: "\u5B66\u5386", options: ["\u5927\u4E13", "\u672C\u79D1", "\u7855\u58EB", "\u535A\u58EB"] },
-            { key: "major", label: "\u4E13\u4E1A" },
-            { key: "eduRange", label: "\u5728\u6821\u65F6\u95F4", picker: "monthRange" }
+            { key: "school", label: "学校" },
+            { key: "degree", label: "学历", options: ["大专", "本科", "硕士", "博士"] },
+            { key: "major", label: "专业" },
+            { key: "eduRange", label: "在校时间", picker: "monthRange" }
           ]
         },
         {
-          title: "\u5DE5\u4F5C\u7ECF\u5386",
-          note: "\u5199\u6700\u8FD1\u4E00\u6BB5\u3002\u57CE\u5E02\u6309\u516C\u53F8\u540D\u5F00\u5934\u8BA4\uFF0C\u4E0D\u5BF9\u53EF\u4EE5\u6539",
+          title: "工作经历",
+          note: "写最近一段。城市按公司名开头认，不对可以改",
           fields: [
-            { key: "company", label: "\u516C\u53F8" },
-            { key: "title", label: "\u804C\u4F4D" },
-            { key: "city", label: "\u5DE5\u4F5C\u57CE\u5E02", placeholder: "\u4F8B\u5982 \u5E7F\u5DDE" },
-            { key: "workRange", label: "\u5728\u804C\u65F6\u95F4", picker: "monthRange" },
-            { key: "role", label: "\u73B0\u4ECE\u4E8B\u804C\u4E1A", placeholder: "\u548C\u4E0B\u62C9\u4E0D\u5B8C\u5168\u4E00\u6837\u65F6\uFF0C\u4F1A\u9009\u63A5\u8FD1\u7684" },
-            { key: "industry", label: "\u73B0\u4ECE\u4E8B\u884C\u4E1A", placeholder: "\u4F1A\u5148\u641C\u7D22\uFF0C\u518D\u52FE\u9009\u63A5\u8FD1\u7684\u4E00\u9879" },
-            { key: "salary", label: "\u73B0\u6708\u85AA", placeholder: "\u4F8B\u5982 20000\u3002\u4E0B\u62C9\u662F\u533A\u95F4\u65F6\u9009\u5305\u542B\u8FD9\u4E2A\u6570\u7684\u4E00\u6863" },
-            { key: "duties", label: "\u5DE5\u4F5C\u804C\u8D23", placeholder: "\u6700\u8FD1\u4E00\u6BB5\u5728\u505A\u4EC0\u4E48", multiline: true, max: 500 }
+            { key: "company", label: "公司" },
+            { key: "title", label: "职位" },
+            { key: "city", label: "工作城市", placeholder: "例如 广州" },
+            { key: "workRange", label: "在职时间", picker: "monthRange" },
+            { key: "role", label: "现从事职业", placeholder: "和下拉不完全一样时，会选接近的" },
+            { key: "industry", label: "现从事行业", placeholder: "会先搜索，再勾选接近的一项" },
+            { key: "salary", label: "现月薪", placeholder: "例如 20000。下拉是区间时选包含这个数的一档" },
+            { key: "duties", label: "工作职责", placeholder: "最近一段在做什么", multiline: true, max: 500 }
           ]
         },
         {
-          title: "\u6C42\u804C\u610F\u5411",
-          note: "\u80FD\u5BF9\u4E0A\u7684\u76F4\u63A5\u586B\u3002\u53EA\u80FD\u63A8\u6D4B\u7684\u4F1A\u5148\u9009\u4E00\u4E2A\u63A5\u8FD1\u7684\uFF0C\u6807\u6210\u5F85\u6838\u5BF9\u3002\u6708\u85AA\u7B80\u5386\u91CC\u6CA1\u6709\u5C31\u4E0D\u4F1A\u586B",
+          title: "求职意向",
+          note: "能对上的直接填。只能推测的会先选一个接近的，标成待核对。月薪简历里没有就不会填",
           fields: [
-            { key: "intent", label: "\u641C\u7D22\u5173\u952E\u8BCD", placeholder: "\u4F8B\u5982 iOS \u5F00\u53D1" },
-            { key: "expectRole", label: "\u671F\u671B\u804C\u4E1A", placeholder: "\u4F8B\u5982 iOS \u9AD8\u7EA7\u5F00\u53D1\u5DE5\u7A0B\u5E08\u3002\u4F1A\u9009\u63A5\u8FD1\u7684\uFF0C\u653E\u5230\u5F85\u6838\u5BF9" },
-            { key: "expectIndustry", label: "\u671F\u671B\u884C\u4E1A", placeholder: "\u4F1A\u5148\u641C\u7D22\uFF0C\u518D\u52FE\u9009\u63A5\u8FD1\u7684\u4E00\u9879" },
-            { key: "expectCity", label: "\u671F\u671B\u57CE\u5E02", placeholder: "\u4F8B\u5982 \u5E7F\u5DDE" },
-            { key: "expectSalary", label: "\u671F\u671B\u6708\u85AA", placeholder: "\u4F8B\u5982 25000\u3002\u4E0B\u62C9\u662F\u533A\u95F4\u65F6\u9009\u5305\u542B\u8FD9\u4E2A\u6570\u7684\u4E00\u6863" },
-            { key: "arrival", label: "\u5230\u5C97\u65F6\u95F4", placeholder: "\u4F8B\u5982 \u968F\u65F6\u5230\u5C97\u3002\u6CA1\u6709\u8FD9\u4E00\u9879\u65F6\u9009\u6700\u77ED\u7684\u4E00\u6863" }
+            { key: "intent", label: "搜索关键词", placeholder: "例如 iOS 开发" },
+            { key: "expectRole", label: "期望职业", placeholder: "例如 iOS 高级开发工程师。会选接近的，放到待核对" },
+            { key: "expectIndustry", label: "期望行业", placeholder: "会先搜索，再勾选接近的一项" },
+            { key: "expectCity", label: "期望城市", placeholder: "例如 广州" },
+            { key: "expectSalary", label: "期望月薪", placeholder: "例如 25000。下拉是区间时选包含这个数的一档" },
+            { key: "arrival", label: "到岗时间", placeholder: "例如 随时到岗。没有这一项时选最短的一档" }
           ]
         },
         {
-          title: "\u8BED\u8A00",
-          note: "\u542C\u8BF4\u548C\u8BFB\u5199\u7528\u540C\u4E00\u6863",
+          title: "语言",
+          note: "听说和读写用同一档",
           fields: [
-            { key: "language", label: "\u8BED\u8A00", placeholder: "\u4F8B\u5982 \u82F1\u8BED" },
-            { key: "langLevel", label: "\u638C\u63E1\u7A0B\u5EA6", options: ["\u4E00\u822C", "\u826F\u597D", "\u719F\u7EC3", "\u7CBE\u901A"] }
+            { key: "language", label: "语言", placeholder: "例如 英语" },
+            { key: "langLevel", label: "掌握程度", options: ["一般", "良好", "熟练", "精通"] }
           ]
         },
         {
-          title: "\u5176\u4ED6",
-          note: "\u5F88\u591A\u8868\u4F1A\u95EE\uFF0C\u5199\u4E86\u624D\u4F1A\u586B",
+          title: "其他",
+          note: "很多表会问，写了才会填",
           fields: [
-            { key: "politics", label: "\u653F\u6CBB\u9762\u8C8C", options: ["\u4E2D\u5171\u515A\u5458", "\u4E2D\u5171\u9884\u5907\u515A\u5458", "\u5171\u9752\u56E2\u5458", "\u7FA4\u4F17", "\u6C11\u4E3B\u515A\u6D3E"] },
-            { key: "gpa", label: "\u7EE9\u70B9", placeholder: "\u4F8B\u5982 3.6 / 4.0" }
+            { key: "politics", label: "政治面貌", options: ["中共党员", "中共预备党员", "共青团员", "群众", "民主党派"] },
+            { key: "gpa", label: "绩点", placeholder: "例如 3.6 / 4.0" }
           ]
         }
       ];
@@ -147,54 +147,54 @@ globalThis.__gjLoadPdfLib=function(){
       var FIELD_KEYS = ALL_FIELDS.map((field) => field.key);
       var LOCAL_KEYS = ALL_FIELDS.filter((field) => field.local).map((field) => field.key);
       var HINT_KEYS = ["school", "degree", "company", "title", "intent", "city", "language"];
-      var ID_LABELS = ["\u8BC1\u4EF6\u53F7", "\u8BC1\u4EF6\u53F7\u7801", "\u8EAB\u4EFD\u8BC1", "\u8EAB\u4EFD\u8BC1\u53F7", "\u8EAB\u4EFD\u8BC1\u53F7\u7801", "idnumber", "idno"];
+      var ID_LABELS = ["证件号", "证件号码", "身份证", "身份证号", "身份证号码", "idnumber", "idno"];
       var RULES = [
-        { key: "name", aliases: ["\u59D3\u540D", "\u771F\u5B9E\u59D3\u540D", "\u60A8\u7684\u59D3\u540D", "fullname", "name"], exclude: /紧急|推荐|家长|父亲|母亲|父母|监护|英文名|firstname|lastname|^姓$|^名$/i },
+        { key: "name", aliases: ["姓名", "真实姓名", "您的姓名", "fullname", "name"], exclude: /紧急|推荐|家长|父亲|母亲|父母|监护|英文名|firstname|lastname|^姓$|^名$/i },
         { key: "idNo", aliases: ID_LABELS.slice(), exclude: /紧急联系人|推荐人|家长|父亲|母亲|父母|监护人/ },
-        { key: "gender", aliases: ["\u6027\u522B", "gender", "sex"], exclude: /紧急|推荐|家长|父亲|母亲/ },
-        { key: "phone", aliases: ["\u624B\u673A", "\u624B\u673A\u53F7", "\u624B\u673A\u53F7\u7801", "\u79FB\u52A8\u7535\u8BDD", "\u8054\u7CFB\u7535\u8BDD", "\u7535\u8BDD", "phone", "mobile", "tel"], exclude: /紧急|推荐|家长|父亲|母亲|父母|监护|固话|座机|区号|分机|联系人/ },
-        { key: "email", aliases: ["\u90AE\u7BB1", "\u7535\u5B50\u90AE\u7BB1", "\u7535\u5B50\u90AE\u4EF6", "email", "e-mail"], exclude: /紧急|推荐|家长|父亲|母亲|父母|监护|联系人/ },
-        { key: "school", aliases: ["\u5B66\u6821", "\u5B66\u6821\u540D\u79F0", "\u6BD5\u4E1A\u9662\u6821", "\u6BD5\u4E1A\u5B66\u6821", "\u5C31\u8BFB\u5B66\u6821", "\u5C31\u8BFB\u9662\u6821", "\u6700\u9AD8\u5B66\u5386\u9662\u6821", "school", "university", "college"], exclude: /第一学历/ },
-        { key: "degree", aliases: ["\u5B66\u5386", "\u6700\u9AD8\u5B66\u5386", "\u6559\u80B2\u7A0B\u5EA6", "\u5B66\u4F4D", "degree"], exclude: /第一学历|期望/ },
-        { key: "major", aliases: ["\u4E13\u4E1A", "\u4E13\u4E1A\u540D\u79F0", "\u6240\u5B66\u4E13\u4E1A", "major"], exclude: /期望/ },
-        { key: "eduRange", aliases: ["\u5728\u6821\u65F6\u95F4", "\u5728\u8BFB\u65F6\u95F4", "\u5C31\u8BFB\u65F6\u95F4", "\u6559\u80B2\u8D77\u6B62\u65F6\u95F4"], exclude: /工作|在职/ },
-        { key: "company", aliases: ["\u516C\u53F8", "\u516C\u53F8\u540D\u79F0", "\u5DE5\u4F5C\u5355\u4F4D", "\u5355\u4F4D\u540D\u79F0", "\u73B0\u5DE5\u4F5C\u5355\u4F4D", "company", "employer"], exclude: /期望|推荐/ },
-        { key: "title", aliases: ["\u804C\u4F4D", "\u804C\u4F4D\u540D\u79F0", "\u5C97\u4F4D", "\u804C\u52A1", "jobtitle", "position"], exclude: /期望|应聘|担任|推荐|现从事|目前职业/ },
-        { key: "workRange", aliases: ["\u5728\u804C\u65F6\u95F4", "\u4EFB\u804C\u65F6\u95F4", "\u5DE5\u4F5C\u8D77\u6B62\u65F6\u95F4"], exclude: /在校|就读|教育/ },
-        { key: "birthday", aliases: ["\u51FA\u751F\u65E5\u671F", "\u751F\u65E5", "\u51FA\u751F\u5E74\u6708"], exclude: /家长|父亲|母亲|父母/ },
-        { key: "years", aliases: ["\u5DE5\u4F5C\u5E74\u9650", "\u5DE5\u4F5C\u7ECF\u9A8C", "\u4ECE\u4E1A\u5E74\u9650"], exclude: /开始|结束|在校|期望/ },
-        { key: "jobStatus", aliases: ["\u6C42\u804C\u72B6\u6001", "\u5728\u804C\u72B6\u6001", "\u76EE\u524D\u72B6\u6001", "\u5DE5\u4F5C\u72B6\u6001", "\u5C31\u804C\u72B6\u6001"], exclude: /到岗/ },
-        { key: "city", aliases: ["\u73B0\u5DE5\u4F5C\u57CE\u5E02", "\u5DE5\u4F5C\u57CE\u5E02", "\u6240\u5728\u57CE\u5E02", "\u73B0\u5C45\u57CE\u5E02"], exclude: /期望|户口|籍贯|家乡/ },
-        { key: "role", aliases: ["\u73B0\u4ECE\u4E8B\u804C\u4E1A", "\u76EE\u524D\u804C\u4E1A", "\u5F53\u524D\u804C\u4E1A", "\u73B0\u804C\u4E1A"], exclude: /期望/ },
-        { key: "industry", aliases: ["\u73B0\u4ECE\u4E8B\u884C\u4E1A", "\u76EE\u524D\u884C\u4E1A", "\u6240\u5728\u884C\u4E1A", "\u4ECE\u4E8B\u884C\u4E1A"], exclude: /期望/ },
-        { key: "salary", aliases: ["\u73B0\u6708\u85AA\u7A0E\u524D", "\u73B0\u6708\u85AA", "\u76EE\u524D\u6708\u85AA", "\u5F53\u524D\u6708\u85AA", "\u76EE\u524D\u85AA\u8D44"], exclude: /期望/ },
-        { key: "duties", aliases: ["\u5DE5\u4F5C\u804C\u8D23", "\u804C\u8D23\u63CF\u8FF0", "\u5C97\u4F4D\u804C\u8D23", "\u5DE5\u4F5C\u5185\u5BB9", "\u5DE5\u4F5C\u63CF\u8FF0"], exclude: /期望/ },
-        { key: "intent", aliases: ["\u641C\u7D22\u804C\u4F4D\u5173\u952E\u8BCD", "\u804C\u4F4D\u5173\u952E\u8BCD", "\u6C42\u804C\u610F\u5411", "\u6C42\u804C\u5173\u952E\u8BCD"], exclude: /期望/ },
-        { key: "expectRole", aliases: ["\u671F\u671B\u4ECE\u4E8B\u804C\u4E1A", "\u671F\u671B\u804C\u4F4D", "\u671F\u671B\u804C\u4E1A", "\u671F\u671B\u5C97\u4F4D"], exclude: /$^/ },
-        { key: "expectIndustry", aliases: ["\u671F\u671B\u4ECE\u4E8B\u884C\u4E1A", "\u671F\u671B\u884C\u4E1A"], exclude: /$^/ },
-        { key: "expectCity", aliases: ["\u671F\u671B\u5DE5\u4F5C\u57CE\u5E02", "\u671F\u671B\u57CE\u5E02", "\u610F\u5411\u57CE\u5E02"], exclude: /$^/ },
-        { key: "expectSalary", aliases: ["\u671F\u671B\u6708\u85AA\u7A0E\u524D", "\u671F\u671B\u6708\u85AA", "\u671F\u671B\u85AA\u8D44", "\u671F\u671B\u5DE5\u8D44"], exclude: /$^/ },
-        { key: "arrival", aliases: ["\u5230\u5C97\u65F6\u95F4", "\u6700\u5FEB\u5230\u5C97", "\u53EF\u5230\u5C97\u65F6\u95F4"], exclude: /$^/ },
-        { key: "language", aliases: ["\u8BED\u8A00\u7C7B\u578B", "\u8BED\u79CD", "\u5916\u8BED\u8BED\u79CD"], exclude: /等级|掌握|听说|读写/ },
-        { key: "langLevel", aliases: ["\u638C\u63E1\u7A0B\u5EA6", "\u542C\u8BF4\u80FD\u529B", "\u8BFB\u5199\u80FD\u529B", "\u542C\u8BF4", "\u8BFB\u5199"], exclude: /类型|语种/ },
-        { key: "politics", aliases: ["\u653F\u6CBB\u9762\u8C8C", "\u653F\u6CBB\u9762\u76EE"], exclude: /$^/ },
-        { key: "gpa", aliases: ["\u7EE9\u70B9", "gpa", "\u6210\u7EE9\u7EE9\u70B9"], exclude: /$^/ }
+        { key: "gender", aliases: ["性别", "gender", "sex"], exclude: /紧急|推荐|家长|父亲|母亲/ },
+        { key: "phone", aliases: ["手机", "手机号", "手机号码", "移动电话", "联系电话", "电话", "phone", "mobile", "tel"], exclude: /紧急|推荐|家长|父亲|母亲|父母|监护|固话|座机|区号|分机|联系人/ },
+        { key: "email", aliases: ["邮箱", "电子邮箱", "电子邮件", "email", "e-mail"], exclude: /紧急|推荐|家长|父亲|母亲|父母|监护|联系人/ },
+        { key: "school", aliases: ["学校", "学校名称", "毕业院校", "毕业学校", "就读学校", "就读院校", "最高学历院校", "school", "university", "college"], exclude: /第一学历/ },
+        { key: "degree", aliases: ["学历", "最高学历", "教育程度", "学位", "degree"], exclude: /第一学历|期望/ },
+        { key: "major", aliases: ["专业", "专业名称", "所学专业", "major"], exclude: /期望/ },
+        { key: "eduRange", aliases: ["在校时间", "在读时间", "就读时间", "教育起止时间"], exclude: /工作|在职/ },
+        { key: "company", aliases: ["公司", "公司名称", "工作单位", "单位名称", "现工作单位", "company", "employer"], exclude: /期望|推荐/ },
+        { key: "title", aliases: ["职位", "职位名称", "岗位", "职务", "jobtitle", "position"], exclude: /期望|应聘|担任|推荐|现从事|目前职业/ },
+        { key: "workRange", aliases: ["在职时间", "任职时间", "工作起止时间"], exclude: /在校|就读|教育/ },
+        { key: "birthday", aliases: ["出生日期", "生日", "出生年月"], exclude: /家长|父亲|母亲|父母/ },
+        { key: "years", aliases: ["工作年限", "工作经验", "从业年限"], exclude: /开始|结束|在校|期望/ },
+        { key: "jobStatus", aliases: ["求职状态", "在职状态", "目前状态", "工作状态", "就职状态"], exclude: /到岗/ },
+        { key: "city", aliases: ["现工作城市", "工作城市", "所在城市", "现居城市"], exclude: /期望|户口|籍贯|家乡/ },
+        { key: "role", aliases: ["现从事职业", "目前职业", "当前职业", "现职业"], exclude: /期望/ },
+        { key: "industry", aliases: ["现从事行业", "目前行业", "所在行业", "从事行业"], exclude: /期望/ },
+        { key: "salary", aliases: ["现月薪税前", "现月薪", "目前月薪", "当前月薪", "目前薪资"], exclude: /期望/ },
+        { key: "duties", aliases: ["工作职责", "职责描述", "岗位职责", "工作内容", "工作描述"], exclude: /期望/ },
+        { key: "intent", aliases: ["搜索职位关键词", "职位关键词", "求职意向", "求职关键词"], exclude: /期望/ },
+        { key: "expectRole", aliases: ["期望从事职业", "期望职位", "期望职业", "期望岗位"], exclude: /$^/ },
+        { key: "expectIndustry", aliases: ["期望从事行业", "期望行业"], exclude: /$^/ },
+        { key: "expectCity", aliases: ["期望工作城市", "期望城市", "意向城市"], exclude: /$^/ },
+        { key: "expectSalary", aliases: ["期望月薪税前", "期望月薪", "期望薪资", "期望工资"], exclude: /$^/ },
+        { key: "arrival", aliases: ["到岗时间", "最快到岗", "可到岗时间"], exclude: /$^/ },
+        { key: "language", aliases: ["语言类型", "语种", "外语语种"], exclude: /等级|掌握|听说|读写/ },
+        { key: "langLevel", aliases: ["掌握程度", "听说能力", "读写能力", "听说", "读写"], exclude: /类型|语种/ },
+        { key: "politics", aliases: ["政治面貌", "政治面目"], exclude: /$^/ },
+        { key: "gpa", aliases: ["绩点", "gpa", "成绩绩点"], exclude: /$^/ }
       ];
       var DEGREE_ALIASES = {
-        \u5927\u4E13: ["\u4E13\u79D1", "\u9AD8\u804C", "\u9AD8\u804C\u4E13\u79D1"],
-        \u672C\u79D1: ["\u5927\u5B66\u672C\u79D1", "\u5B66\u58EB", "\u672C\u79D1\u751F", "\u5168\u65E5\u5236\u672C\u79D1"],
-        \u7855\u58EB: ["\u7855\u58EB\u7814\u7A76\u751F", "\u7814\u7A76\u751F", "\u7855\u58EB\u751F"],
-        \u535A\u58EB: ["\u535A\u58EB\u7814\u7A76\u751F", "\u535A\u58EB\u751F"]
+        大专: ["专科", "高职", "高职专科"],
+        本科: ["大学本科", "学士", "本科生", "全日制本科"],
+        硕士: ["硕士研究生", "研究生", "硕士生"],
+        博士: ["博士研究生", "博士生"]
       };
       var DEGREE_RANK = {
-        \u5927\u4E13: ["\u65E0\u5B66\u4F4D"],
-        \u672C\u79D1: ["\u5B66\u58EB", "\u5B66\u58EB\u5B66\u4F4D"],
-        \u7855\u58EB: ["\u7855\u58EB", "\u7855\u58EB\u5B66\u4F4D"],
-        \u535A\u58EB: ["\u535A\u58EB", "\u535A\u58EB\u5B66\u4F4D"]
+        大专: ["无学位"],
+        本科: ["学士", "学士学位"],
+        硕士: ["硕士", "硕士学位"],
+        博士: ["博士", "博士学位"]
       };
       var GENDER_ALIASES = {
-        \u7537: ["male", "m"],
-        \u5973: ["female", "f"]
+        男: ["male", "m"],
+        女: ["female", "f"]
       };
       var RECRUIT_HOST_SUFFIXES = [
         "zhiye.com",
@@ -253,18 +253,18 @@ globalThis.__gjLoadPdfLib=function(){
         if (!startMissing && !endMissing) return raw;
         const left = start && start.year ? `${start.year}-${pad2(startMissing ? 9 : start.month)}` : "";
         let right = "";
-        if (end && end.ongoing) right = "\u81F3\u4ECA";
+        if (end && end.ongoing) right = "至今";
         else if (end && end.year) right = `${end.year}-${pad2(endMissing ? 6 : end.month)}`;
-        if (left && right) return `${left} \u2013 ${right}`;
+        if (left && right) return `${left} – ${right}`;
         return left || right || raw;
       }
       function joinMonthRange(start, end) {
         const left = String(start || "").trim();
         const right = String(end || "").trim();
         if (!left && !right) return "";
-        if (left && !right) return `${left} \u2013 \u81F3\u4ECA`;
+        if (left && !right) return `${left} – 至今`;
         if (!left) return right;
-        return `${left} \u2013 ${right}`;
+        return `${left} – ${right}`;
       }
       function sanitizeProfile(input) {
         const profile = emptyProfile();
@@ -282,10 +282,10 @@ globalThis.__gjLoadPdfLib=function(){
         return profile;
       }
       function limitMessage(kind, overPages, overSize) {
-        const verb = kind === "upload" ? "\u4E0D\u80FD\u4E0A\u4F20\u8BC6\u522B" : "\u6CA1\u6709\u8BFB\u53D6";
-        if (overPages && overSize) return `\u8FD9\u4EFD PDF \u8D85\u8FC7 5 \u9875\uFF0C\u4E5F\u8D85\u8FC7 5 MB\uFF0C${verb}\u3002\u6362\u4E00\u4EFD\uFF0C\u6216\u6539\u6210\u624B\u52A8\u586B\u5199\u3002`;
-        if (overPages) return `\u8FD9\u4EFD PDF \u8D85\u8FC7 5 \u9875\uFF0C${verb}\u3002\u6362\u4E00\u4EFD\uFF0C\u6216\u6539\u6210\u624B\u52A8\u586B\u5199\u3002`;
-        if (overSize) return `\u8FD9\u4EFD PDF \u8D85\u8FC7 5 MB\uFF0C${verb}\u3002\u6362\u4E00\u4EFD\uFF0C\u6216\u6539\u6210\u624B\u52A8\u586B\u5199\u3002`;
+        const verb = kind === "upload" ? "不能上传识别" : "没有读取";
+        if (overPages && overSize) return `这份 PDF 超过 5 页，也超过 5 MB，${verb}。换一份，或改成手动填写。`;
+        if (overPages) return `这份 PDF 超过 5 页，${verb}。换一份，或改成手动填写。`;
+        if (overSize) return `这份 PDF 超过 5 MB，${verb}。换一份，或改成手动填写。`;
         return "";
       }
       function activeRules() {
@@ -308,9 +308,9 @@ globalThis.__gjLoadPdfLib=function(){
       }
       function dateFieldKey(label, section) {
         const normalized = normLabel(label);
-        if (normalized === "\u51FA\u751F\u65E5\u671F" || normalized === "\u751F\u65E5" || normalized === "\u51FA\u751F\u5E74\u6708") return "birthday";
-        const start = normalized === "\u5F00\u59CB\u65F6\u95F4" || normalized === "\u5165\u5B66\u65F6\u95F4" || normalized === "\u5165\u6821\u65F6\u95F4" || normalized === "\u5165\u804C\u65F6\u95F4";
-        const end = normalized === "\u7ED3\u675F\u65F6\u95F4" || normalized === "\u6BD5\u4E1A\u65F6\u95F4" || normalized === "\u79BB\u804C\u65F6\u95F4";
+        if (normalized === "出生日期" || normalized === "生日" || normalized === "出生年月") return "birthday";
+        const start = normalized === "开始时间" || normalized === "入学时间" || normalized === "入校时间" || normalized === "入职时间";
+        const end = normalized === "结束时间" || normalized === "毕业时间" || normalized === "离职时间";
         if (!start && !end) return "";
         const sec = String(section || "");
         if (/教育|在校|学校/.test(sec)) return start ? "eduStart" : "eduEnd";
@@ -405,7 +405,7 @@ globalThis.__gjLoadPdfLib=function(){
           return {
             optionText: unique[0],
             status: "check",
-            reason: `\u8D44\u6599\u5199\u300C${value}\u300D\uFF0C\u9009\u4E86\u300C${unique[0]}\u300D`
+            reason: `资料写「${value}」，选了「${unique[0]}」`
           };
         }
         return null;
@@ -424,33 +424,33 @@ globalThis.__gjLoadPdfLib=function(){
         return out;
       }
       var CITY_PARENT = {
-        \u5317\u4EAC: ["\u5317\u4EAC", "\u5317\u4EAC\u5E02"],
-        \u4E0A\u6D77: ["\u4E0A\u6D77", "\u4E0A\u6D77\u5E02"],
-        \u5929\u6D25: ["\u5929\u6D25", "\u5929\u6D25\u5E02"],
-        \u91CD\u5E86: ["\u91CD\u5E86", "\u91CD\u5E86\u5E02"],
-        \u5E7F\u5DDE: ["\u5E7F\u4E1C", "\u5E7F\u4E1C\u7701"],
-        \u6DF1\u5733: ["\u5E7F\u4E1C", "\u5E7F\u4E1C\u7701"],
-        \u4F5B\u5C71: ["\u5E7F\u4E1C", "\u5E7F\u4E1C\u7701"],
-        \u4E1C\u839E: ["\u5E7F\u4E1C", "\u5E7F\u4E1C\u7701"],
-        \u676D\u5DDE: ["\u6D59\u6C5F", "\u6D59\u6C5F\u7701"],
-        \u5B81\u6CE2: ["\u6D59\u6C5F", "\u6D59\u6C5F\u7701"],
-        \u5357\u4EAC: ["\u6C5F\u82CF", "\u6C5F\u82CF\u7701"],
-        \u82CF\u5DDE: ["\u6C5F\u82CF", "\u6C5F\u82CF\u7701"],
-        \u65E0\u9521: ["\u6C5F\u82CF", "\u6C5F\u82CF\u7701"],
-        \u6210\u90FD: ["\u56DB\u5DDD", "\u56DB\u5DDD\u7701"],
-        \u6B66\u6C49: ["\u6E56\u5317", "\u6E56\u5317\u7701"],
-        \u957F\u6C99: ["\u6E56\u5357", "\u6E56\u5357\u7701"],
-        \u897F\u5B89: ["\u9655\u897F", "\u9655\u897F\u7701"],
-        \u90D1\u5DDE: ["\u6CB3\u5357", "\u6CB3\u5357\u7701"],
-        \u9752\u5C9B: ["\u5C71\u4E1C", "\u5C71\u4E1C\u7701"],
-        \u6D4E\u5357: ["\u5C71\u4E1C", "\u5C71\u4E1C\u7701"],
-        \u53A6\u95E8: ["\u798F\u5EFA", "\u798F\u5EFA\u7701"],
-        \u798F\u5DDE: ["\u798F\u5EFA", "\u798F\u5EFA\u7701"],
-        \u5408\u80A5: ["\u5B89\u5FBD", "\u5B89\u5FBD\u7701"],
-        \u6606\u660E: ["\u4E91\u5357", "\u4E91\u5357\u7701"],
-        \u5927\u8FDE: ["\u8FBD\u5B81", "\u8FBD\u5B81\u7701"]
+        北京: ["北京", "北京市"],
+        上海: ["上海", "上海市"],
+        天津: ["天津", "天津市"],
+        重庆: ["重庆", "重庆市"],
+        广州: ["广东", "广东省"],
+        深圳: ["广东", "广东省"],
+        佛山: ["广东", "广东省"],
+        东莞: ["广东", "广东省"],
+        杭州: ["浙江", "浙江省"],
+        宁波: ["浙江", "浙江省"],
+        南京: ["江苏", "江苏省"],
+        苏州: ["江苏", "江苏省"],
+        无锡: ["江苏", "江苏省"],
+        成都: ["四川", "四川省"],
+        武汉: ["湖北", "湖北省"],
+        长沙: ["湖南", "湖南省"],
+        西安: ["陕西", "陕西省"],
+        郑州: ["河南", "河南省"],
+        青岛: ["山东", "山东省"],
+        济南: ["山东", "山东省"],
+        厦门: ["福建", "福建省"],
+        福州: ["福建", "福建省"],
+        合肥: ["安徽", "安徽省"],
+        昆明: ["云南", "云南省"],
+        大连: ["辽宁", "辽宁省"]
       };
-      var ARRIVAL_SOON = ["\u968F\u65F6\u5230\u5C97", "\u968F\u65F6", "\u5373\u65F6\u5230\u5C97", "\u53EF\u7ACB\u5373\u5230\u5C97", "\u7ACB\u5373\u5230\u5C97", "\u5373\u53EF\u5230\u5C97", "\u4E00\u5468\u5185", "\u4E00\u5468\u4EE5\u5185", "\u4E00\u5468\u5185\u5230\u5C97", "\u4E00\u4E2A\u6708\u5185"];
+      var ARRIVAL_SOON = ["随时到岗", "随时", "即时到岗", "可立即到岗", "立即到岗", "即可到岗", "一周内", "一周以内", "一周内到岗", "一个月内"];
       function cityParents(value) {
         const name = String(value || "").replace(/市$/, "").trim();
         return (CITY_PARENT[name] || []).slice();
@@ -536,15 +536,15 @@ globalThis.__gjLoadPdfLib=function(){
           bestWidth = width;
         });
         if (!best) return null;
-        return { optionText: best, status: "check", reason: `\u8D44\u6599\u5199\u300C${value}\u300D\uFF0C\u9009\u4E86\u300C${best}\u300D` };
+        return { optionText: best, status: "check", reason: `资料写「${value}」，选了「${best}」` };
       }
       function moneyYuan(num, unit, fallbackUnit) {
         const n = Number(num);
         if (!Number.isFinite(n)) return null;
         const u = String(unit || fallbackUnit || "");
-        if (u === "\u4E07") return Math.round(n * 1e4);
-        if (u === "\u5343" || u.toLowerCase() === "k") return Math.round(n * 1e3);
-        if (u === "\u5143") return Math.round(n);
+        if (u === "万") return Math.round(n * 1e4);
+        if (u === "千" || u.toLowerCase() === "k") return Math.round(n * 1e3);
+        if (u === "元") return Math.round(n);
         if (n >= 100) return Math.round(n);
         return Math.round(n * 1e3);
       }
@@ -595,7 +595,7 @@ globalThis.__gjLoadPdfLib=function(){
           bestWidth = width;
         });
         if (!best) return null;
-        return { optionText: best, status: "check", reason: `\u8D44\u6599\u5199\u300C${value}\u300D\uFF0C\u9009\u4E86\u300C${best}\u300D` };
+        return { optionText: best, status: "check", reason: `资料写「${value}」，选了「${best}」` };
       }
       function arrivalDays(text) {
         const raw = String(text || "").replace(/\s+/g, "");
@@ -626,7 +626,7 @@ globalThis.__gjLoadPdfLib=function(){
         return {
           optionText: best,
           status: same ? "filled" : "check",
-          reason: same ? "" : `\u8D44\u6599\u5199\u300C${value}\u300D\uFF0C\u9009\u4E86\u300C${best}\u300D`
+          reason: same ? "" : `资料写「${value}」，选了「${best}」`
         };
       }
       function scoreApproxOption(value, options, searches) {
@@ -663,7 +663,7 @@ globalThis.__gjLoadPdfLib=function(){
         return {
           optionText: best,
           status: same ? "filled" : "check",
-          reason: same ? "" : `\u8D44\u6599\u5199\u300C${value}\u300D\uFF0C\u9009\u4E86\u300C${best}\u300D`
+          reason: same ? "" : `资料写「${value}」，选了「${best}」`
         };
       }
       function tagDateSections(list) {
@@ -677,8 +677,8 @@ globalThis.__gjLoadPdfLib=function(){
           if (/学校名称|毕业院校/.test(label)) mode = "edu";
           if (/公司名称|工作单位/.test(label)) mode = "work";
           if (field.control === "date" && !field.section) {
-            if (mode === "edu") field.section = "\u6559\u80B2\u7ECF\u5386";
-            if (mode === "work") field.section = "\u5DE5\u4F5C\u7ECF\u5386";
+            if (mode === "edu") field.section = "教育经历";
+            if (mode === "work") field.section = "工作经历";
           }
         });
       }
@@ -689,7 +689,7 @@ globalThis.__gjLoadPdfLib=function(){
           return {
             id: field.id,
             status: "miss",
-            reason: "\u770B\u4E0D\u51FA\u8FD9\u6BB5\u65E5\u671F\u8BE5\u586B\u54EA\u4E00\u6BB5",
+            reason: "看不出这段日期该填哪一段",
             label: field.label,
             copy: "",
             fix: ""
@@ -701,13 +701,13 @@ globalThis.__gjLoadPdfLib=function(){
         else point = rangePoint(kind.indexOf("edu") === 0 ? safe.eduRange : safe.workRange, 1);
         const copy = dateCopy(point);
         if (!point) {
-          return { id: field.id, status: "miss", reason: "\u8D44\u6599\u91CC\u7A7A\u7740", fix, label: field.label, copy: "", key: fix };
+          return { id: field.id, status: "miss", reason: "资料里空着", fix, label: field.label, copy: "", key: fix };
         }
         if (point.ongoing) {
-          return { id: field.id, status: "miss", reason: "\u8D44\u6599\u5199\u7684\u662F\u81F3\u4ECA", fix, label: field.label, copy: "\u81F3\u4ECA", key: fix };
+          return { id: field.id, status: "miss", reason: "资料写的是至今", fix, label: field.label, copy: "至今", key: fix };
         }
         if (!point.month) {
-          return { id: field.id, status: "miss", reason: "\u8D44\u6599\u91CC\u53EA\u6709\u5E74\u4EFD\uFF0C\u6CA1\u6709\u6708\u4EFD", fix, label: field.label, copy, key: fix };
+          return { id: field.id, status: "miss", reason: "资料里只有年份，没有月份", fix, label: field.label, copy, key: fix };
         }
         return {
           id: field.id,
@@ -741,7 +741,7 @@ globalThis.__gjLoadPdfLib=function(){
           write.kind = "years";
           const num = String(value || "").match(/(\d{1,2})/);
           if (num) write.search = num[1];
-          write.searches = num ? [num[1], `${num[1]}\u5E74`] : [];
+          write.searches = num ? [num[1], `${num[1]}年`] : [];
         } else if (key === "city" || key === "expectCity") {
           write.kind = "city";
           write.parents = cityParents(value);
@@ -752,19 +752,19 @@ globalThis.__gjLoadPdfLib=function(){
             if (item && write.searches.indexOf(item) < 0) write.searches.push(item);
           });
           write.status = "check";
-          write.reason = `\u6309\u300C${value}\u300D\u9009\u57CE\u5E02\uFF0C\u8BF7\u6838\u5BF9`;
+          write.reason = `按「${value}」选城市，请核对`;
         } else if (key === "role" || key === "expectRole") {
           write.kind = "approx";
           write.searches = roleSearches(value);
           write.search = write.searches[0] || value;
           write.status = "check";
-          if (!write.reason) write.reason = `\u6309\u300C${value}\u300D\u9009\u63A5\u8FD1\u7684\u4E00\u9879\uFF0C\u8BF7\u6838\u5BF9`;
+          if (!write.reason) write.reason = `按「${value}」选接近的一项，请核对`;
         } else if (key === "industry" || key === "expectIndustry") {
           write.kind = "approx";
           write.searches = industrySearches(value);
           write.search = write.searches[0] || value;
           write.status = "check";
-          if (!write.reason) write.reason = `\u6309\u300C${value}\u300D\u9009\u63A5\u8FD1\u7684\u4E00\u9879\uFF0C\u8BF7\u6838\u5BF9`;
+          if (!write.reason) write.reason = `按「${value}」选接近的一项，请核对`;
         } else if (key === "language") {
           write.search = value;
           write.searches = value ? [value] : [];
@@ -774,7 +774,7 @@ globalThis.__gjLoadPdfLib=function(){
           write.searches = [];
           if (!matched || matched.status !== "filled") {
             write.status = "check";
-            if (!write.reason) write.reason = `\u8D44\u6599\u5199\u300C${value}\u300D\uFF0C\u9009\u6700\u77ED\u80FD\u5230\u5C97\u7684\u4E00\u9879`;
+            if (!write.reason) write.reason = `资料写「${value}」，选最短能到岗的一项`;
           }
         } else if (key === "salary" || key === "expectSalary") {
           write.kind = "salary";
@@ -782,7 +782,7 @@ globalThis.__gjLoadPdfLib=function(){
           write.searches = [];
           if (!matched || matched.status !== "filled") {
             write.status = "check";
-            if (!write.reason) write.reason = `\u8D44\u6599\u5199\u300C${value}\u300D\uFF0C\u6309\u533A\u95F4\u9009\u4E00\u6863`;
+            if (!write.reason) write.reason = `资料写「${value}」，按区间选一档`;
           }
         }
         return write;
@@ -794,11 +794,11 @@ globalThis.__gjLoadPdfLib=function(){
           const word = String(item || "").trim();
           if (word && out.indexOf(word) < 0) out.push(word);
         }
-        ["iOS", "Android", "\u524D\u7AEF", "\u540E\u7AEF", "\u7B97\u6CD5", "\u6D4B\u8BD5", "\u8FD0\u7EF4"].forEach((word) => {
+        ["iOS", "Android", "前端", "后端", "算法", "测试", "运维"].forEach((word) => {
           if (text.toLowerCase().includes(word.toLowerCase())) add(word);
         });
-        if (/开发|工程师|程序员/.test(text)) add("\u5F00\u53D1");
-        if (/软件/.test(text)) add("\u8F6F\u4EF6");
+        if (/开发|工程师|程序员/.test(text)) add("开发");
+        if (/软件/.test(text)) add("软件");
         if (text && text.length <= 8) add(text);
         return out.slice(0, 4);
       }
@@ -810,20 +810,20 @@ globalThis.__gjLoadPdfLib=function(){
         }
         if (text) add(text);
         if (/互联网|计算机|软件|开发|iOS|工程师/.test(text)) {
-          ["\u4E92\u8054\u7F51", "\u8BA1\u7B97\u673A", "\u8F6F\u4EF6", "IT"].forEach(add);
+          ["互联网", "计算机", "软件", "IT"].forEach(add);
         }
         return out.slice(0, 4);
       }
       function skipCopy(skip) {
-        if (skip === "date") return "\u65E5\u671F\u63A7\u4EF6\uFF0C\u8FD9\u4E00\u7248\u4E0D\u586B";
-        if (skip === "file") return "\u9644\u4EF6\uFF0C\u8FD9\u4E00\u7248\u4E0D\u4F20";
-        if (skip === "richtext") return "\u5BCC\u6587\u672C\uFF0C\u8FD9\u4E00\u7248\u4E0D\u586B";
-        if (skip === "cascade") return "\u7701\u5E02\u7EA7\u8054\uFF0C\u8FD9\u4E00\u7248\u4E0D\u586B";
-        if (skip === "open") return "\u5F00\u653E\u9898\uFF0C\u8FD9\u4E00\u7248\u4E0D\u586B";
-        if (skip === "password") return "\u5BC6\u7801\uFF0C\u8FD9\u4E00\u7248\u4E0D\u586B";
-        if (skip === "captcha") return "\u9A8C\u8BC1\u7801\uFF0C\u8FD9\u4E00\u7248\u4E0D\u586B";
-        if (skip === "disabled") return "\u8FD9\u4E00\u9879\u4E0D\u80FD\u7F16\u8F91";
-        return "\u8FD9\u4E00\u7248\u4E0D\u586B";
+        if (skip === "date") return "日期控件，这一版不填";
+        if (skip === "file") return "附件，这一版不传";
+        if (skip === "richtext") return "富文本，这一版不填";
+        if (skip === "cascade") return "省市级联，这一版不填";
+        if (skip === "open") return "开放题，这一版不填";
+        if (skip === "password") return "密码，这一版不填";
+        if (skip === "captcha") return "验证码，这一版不填";
+        if (skip === "disabled") return "这一项不能编辑";
+        return "这一版不填";
       }
       function writeProfileValue(field, key, safe) {
         const value = safe[key];
@@ -870,7 +870,7 @@ globalThis.__gjLoadPdfLib=function(){
           const key = matchRule(field.label, field.section);
           if (!key || FIELD_KEYS.indexOf(key) < 0 || !hasValue(safe[key])) return;
           if (key === "idNo" && (isOtherPerson(field.label) || isOtherPerson(field.section))) return;
-          if (normLabel(field.label) === "\u5B66\u4F4D") return;
+          if (normLabel(field.label) === "学位") return;
           claims.push({ field, key });
         });
         const groups = {};
@@ -900,7 +900,7 @@ ${normLabel(claim.field.label)}`;
         });
         list.forEach((field) => {
           if (!field || field.silent || field.skip || !field.empty || claimedIds[field.id]) return;
-          if (normLabel(field.label) !== "\u5B66\u4F4D") return;
+          if (normLabel(field.label) !== "学位") return;
           const accept = (DEGREE_RANK[safe.degree] || []).slice();
           if (!accept.length) return;
           const listed = Array.isArray(field.options) ? field.options : [];
@@ -915,7 +915,7 @@ ${normLabel(claim.field.label)}`;
             accept,
             lazy: !hit && (field.control === "select" || !!field.lazy),
             status: "check",
-            reason: `\u8D44\u6599\u5199\u300C${safe.degree}\u300D\uFF0C\u9009\u4E86\u300C${hit || accept[0]}\u300D`,
+            reason: `资料写「${safe.degree}」，选了「${hit || accept[0]}」`,
             copy: safe.degree,
             label: field.label
           });
@@ -924,10 +924,10 @@ ${normLabel(claim.field.label)}`;
         list.forEach((field) => {
           if (!field || field.silent || field.skip || !field.empty || claimedIds[field.id]) return;
           const label = normLabel(field.label);
-          if (label !== "\u5230\u5C97\u65F6\u95F4" && label !== "\u6700\u5FEB\u5230\u5C97" && label !== "\u53EF\u5230\u5C97\u65F6\u95F4") return;
-          if (safe.jobStatus !== "\u79BB\u804C") return;
+          if (label !== "到岗时间" && label !== "最快到岗" && label !== "可到岗时间") return;
+          if (safe.jobStatus !== "离职") return;
           const listed = Array.isArray(field.options) ? field.options : [];
-          const scored = listed.length ? scoreArrivalOption("\u968F\u65F6\u5230\u5C97", listed) : null;
+          const scored = listed.length ? scoreArrivalOption("随时到岗", listed) : null;
           const hit = scored ? scored.optionText : ARRIVAL_SOON.map((item) => listed.find((option) => normText(option) === normText(item))).find(Boolean);
           if (listed.length && !hit && !field.lazy) return;
           writes.push({
@@ -941,8 +941,8 @@ ${normLabel(claim.field.label)}`;
             searches: [],
             lazy: !hit,
             status: "check",
-            reason: scored && scored.reason ? scored.reason.replace("\u968F\u65F6\u5230\u5C97", "\u79BB\u804C") : "\u8D44\u6599\u5199\u300C\u79BB\u804C\u300D\uFF0C\u9009\u4E86\u80FD\u9A6C\u4E0A\u5230\u5C97\u7684\u9009\u9879",
-            copy: "\u79BB\u804C",
+            reason: scored && scored.reason ? scored.reason.replace("随时到岗", "离职") : "资料写「离职」，选了能马上到岗的选项",
+            copy: "离职",
             label: field.label
           });
           claimedIds[field.id] = "jobStatus";
@@ -970,7 +970,7 @@ ${normLabel(claim.field.label)}`;
               id: field.id,
               status: appliedRow.status,
               label: field.label || labelOf(appliedRow.key),
-              text: appliedRow.key === "idNo" ? hideSecret(appliedRow.status === "check" ? appliedRow.reason || "\u8BF7\u786E\u8BA4" : displayValue(appliedRow), appliedRow.copy || appliedRow.value || "") : appliedRow.status === "check" ? appliedRow.reason || "\u8BF7\u786E\u8BA4" : displayValue(appliedRow),
+              text: appliedRow.key === "idNo" ? hideSecret(appliedRow.status === "check" ? appliedRow.reason || "请确认" : displayValue(appliedRow), appliedRow.copy || appliedRow.value || "") : appliedRow.status === "check" ? appliedRow.reason || "请确认" : displayValue(appliedRow),
               copy: appliedRow.copy || "",
               fix: "",
               source: appliedRow.source || "",
@@ -983,7 +983,7 @@ ${normLabel(claim.field.label)}`;
               id: field.id,
               status: "miss",
               label: field.label || labelOf(appliedRow.key),
-              text: appliedRow.key === "idNo" ? hideSecret(appliedRow.reason || "\u6CA1\u586B\u4E0A", appliedRow.copy || "") : appliedRow.reason || "\u6CA1\u586B\u4E0A",
+              text: appliedRow.key === "idNo" ? hideSecret(appliedRow.reason || "没填上", appliedRow.copy || "") : appliedRow.reason || "没填上",
               copy: appliedRow.copy || "",
               fix: appliedRow.fix || "",
               source: appliedRow.source || "",
@@ -996,7 +996,7 @@ ${normLabel(claim.field.label)}`;
             rows.push({
               id: field.id,
               status: "miss",
-              label: field.label || "\u672A\u547D\u540D",
+              label: field.label || "未命名",
               text: skipCopy(field.skip),
               copy: "",
               fix: ""
@@ -1009,7 +1009,7 @@ ${normLabel(claim.field.label)}`;
               id: field.id,
               status: "miss",
               label: field.label,
-              text: "\u8D44\u6599\u91CC\u7A7A\u7740",
+              text: "资料里空着",
               copy: "",
               fix: emptyKey
             });
@@ -1021,7 +1021,7 @@ ${normLabel(claim.field.label)}`;
               id: field.id,
               status: "miss",
               label: field.label,
-              text: ruled === "idNo" ? hideSecret("\u548C\u7F51\u9875\u4E0A\u7684\u9009\u9879\u5BF9\u4E0D\u4E0A", safe[ruled]) : "\u548C\u7F51\u9875\u4E0A\u7684\u9009\u9879\u5BF9\u4E0D\u4E0A",
+              text: ruled === "idNo" ? hideSecret("和网页上的选项对不上", safe[ruled]) : "和网页上的选项对不上",
               copy: safe[ruled],
               fix: ""
             });
@@ -1032,7 +1032,7 @@ ${normLabel(claim.field.label)}`;
               id: field.id,
               status: "miss",
               label: field.label,
-              text: "\u4E0D\u7528\u4F60\u7684\u624B\u673A\u53F7\u586B",
+              text: "不用你的手机号填",
               copy: "",
               fix: ""
             });
@@ -1041,8 +1041,8 @@ ${normLabel(claim.field.label)}`;
           rows.push({
             id: field.id,
             status: "miss",
-            label: field.label || "\u672A\u547D\u540D",
-            text: "\u8D44\u6599\u91CC\u6CA1\u6709\u8FD9\u4E00\u9879",
+            label: field.label || "未命名",
+            text: "资料里没有这一项",
             copy: "",
             fix: ""
           });
@@ -1101,12 +1101,12 @@ ${normLabel(claim.field.label)}`;
         return rest.slice(0, endAt);
       }
       function workSection(text) {
-        const ends = ["\u4E13\u4E1A\u6280\u80FD", "\u9879\u76EE\u7ECF\u5386", "\u9879\u76EE\u7ECF\u9A8C", "\u6559\u80B2\u7ECF\u5386", "\u6559\u80B2\u80CC\u666F", "\u81EA\u6211\u8BC4\u4EF7"];
-        if (text.includes("\u5DE5\u4F5C\u7ECF\u5386")) return sectionAfter(text, ["\u5DE5\u4F5C\u7ECF\u5386"], ends);
-        return sectionAfter(text, ["\u5B9E\u4E60\u7ECF\u5386"], ends);
+        const ends = ["专业技能", "项目经历", "项目经验", "教育经历", "教育背景", "自我评价"];
+        if (text.includes("工作经历")) return sectionAfter(text, ["工作经历"], ends);
+        return sectionAfter(text, ["实习经历"], ends);
       }
       function educationSection(text) {
-        return sectionAfter(text, ["\u6559\u80B2\u7ECF\u5386", "\u6559\u80B2\u80CC\u666F"], ["\u5DE5\u4F5C\u7ECF\u5386", "\u5B9E\u4E60\u7ECF\u5386", "\u4E13\u4E1A\u6280\u80FD", "\u9879\u76EE\u7ECF\u5386", "\u9879\u76EE\u7ECF\u9A8C", "\u81EA\u6211\u8BC4\u4EF7"]);
+        return sectionAfter(text, ["教育经历", "教育背景"], ["工作经历", "实习经历", "专业技能", "项目经历", "项目经验", "自我评价"]);
       }
       function firstCompany(text) {
         if (!text) return "";
@@ -1150,7 +1150,7 @@ ${normLabel(claim.field.label)}`;
         return chunk;
       }
       function formatRange(start, end) {
-        return `${String(start).replace(/\s+/g, "")} \u2013 ${String(end).replace(/\s+/g, "")}`;
+        return `${String(start).replace(/\s+/g, "")} – ${String(end).replace(/\s+/g, "")}`;
       }
       function firstRange(text) {
         if (!text) return "";
@@ -1173,13 +1173,13 @@ ${normLabel(claim.field.label)}`;
       function degreeIn(text) {
         const found = String(text || "").match(/博士研究生|硕士研究生|博士|硕士|本科|大专|专科/);
         if (!found) return "";
-        if (found[0] === "\u535A\u58EB\u7814\u7A76\u751F" || found[0] === "\u535A\u58EB") return "\u535A\u58EB";
-        if (found[0] === "\u7855\u58EB\u7814\u7A76\u751F" || found[0] === "\u7855\u58EB") return "\u7855\u58EB";
-        if (found[0] === "\u4E13\u79D1" || found[0] === "\u5927\u4E13") return "\u5927\u4E13";
-        return "\u672C\u79D1";
+        if (found[0] === "博士研究生" || found[0] === "博士") return "博士";
+        if (found[0] === "硕士研究生" || found[0] === "硕士") return "硕士";
+        if (found[0] === "专科" || found[0] === "大专") return "大专";
+        return "本科";
       }
       function highestDegree(text) {
-        const order = ["\u535A\u58EB", "\u7855\u58EB", "\u672C\u79D1", "\u5927\u4E13"];
+        const order = ["博士", "硕士", "本科", "大专"];
         let found = "";
         order.some((item) => {
           if (String(text || "").includes(item)) {
@@ -1208,7 +1208,7 @@ ${normLabel(claim.field.label)}`;
       function maskId(value) {
         const text = String(value || "").replace(/\s+/g, "");
         if (!text) return "";
-        if (text.length < 8) return "\u5DF2\u586B\u5199";
+        if (text.length < 8) return "已填写";
         return `${text.slice(0, 3)}****${text.slice(-4)}`;
       }
       function emptySources() {
@@ -1249,7 +1249,7 @@ ${normLabel(claim.field.label)}`;
         });
         return { profile: saved, sources };
       }
-      var ID_EXTRACT_LABELS = ["\u8EAB\u4EFD\u8BC1\u53F7\u7801", "\u8EAB\u4EFD\u8BC1\u53F7", "\u8BC1\u4EF6\u53F7\u7801", "\u8EAB\u4EFD\u8BC1", "\u8BC1\u4EF6\u53F7"];
+      var ID_EXTRACT_LABELS = ["身份证号码", "身份证号", "证件号码", "身份证", "证件号"];
       function extractLabeledId(text) {
         const lines = String(text || "").split(/\n/);
         for (let i = 0; i < lines.length; i += 1) {
@@ -1296,7 +1296,7 @@ ${normLabel(claim.field.label)}`;
             if (lead) profile.name = lead[1];
           }
         }
-        ["\u4E2D\u5171\u9884\u5907\u515A\u5458", "\u4E2D\u5171\u515A\u5458", "\u5171\u9752\u56E2\u5458", "\u6C11\u4E3B\u515A\u6D3E", "\u7FA4\u4F17"].some((item) => {
+        ["中共预备党员", "中共党员", "共青团员", "民主党派", "群众"].some((item) => {
           if (compact.includes(item)) {
             profile.politics = item;
             return true;
@@ -1325,35 +1325,35 @@ ${normLabel(claim.field.label)}`;
         const intent = compact.match(/求职意向\s*[:：]\s*(.+?)(?=\s*(?:个人信息|工作经历|教育经历|学历[:：]|个人优势|工作经验|$))/);
         if (intent) profile.intent = intent[1].replace(/\s+/g, " ").trim();
         const years = compact.match(/(?:工作经验|工作年限|从业年限)\s*[:：]?\s*(\d{1,2})\s*年/);
-        if (years) profile.years = `${years[1]}\u5E74`;
+        if (years) profile.years = `${years[1]}年`;
         const birth = compact.match(/(?:出生日期|出生年月|生日)\s*[:：]?\s*(\d{4}\s*[.\-/年]\s*\d{1,2}(?:\s*[.\-/月]\s*\d{1,2})?)/);
         if (birth) profile.birthday = birth[1].replace(/\s+/g, "");
         else {
           const brief = compact.match(/[男女]\s*[|｜/]\s*(\d{4})(?!\d)/);
           if (brief) profile.birthday = brief[1];
         }
-        if (/就职状态\s*[:：]?\s*离职|目前离职|已离职/.test(compact)) profile.jobStatus = "\u79BB\u804C";
-        else if (/就职状态\s*[:：]?\s*在职|目前在职/.test(compact)) profile.jobStatus = "\u5728\u804C";
-        if (/英语/.test(compact)) profile.language = "\u82F1\u8BED";
-        else if (/日语/.test(compact)) profile.language = "\u65E5\u8BED";
-        if (profile.language === "\u82F1\u8BED") {
-          if (/精通英语|英语精通/.test(compact)) profile.langLevel = "\u7CBE\u901A";
-          else if (/优秀的英语|英语优秀|流利|CET-?\s*6|英语六级|大学英语六级/.test(compact)) profile.langLevel = "\u719F\u7EC3";
-          else if (/CET-?\s*4|英语四级|英语良好/.test(compact)) profile.langLevel = "\u826F\u597D";
+        if (/就职状态\s*[:：]?\s*离职|目前离职|已离职/.test(compact)) profile.jobStatus = "离职";
+        else if (/就职状态\s*[:：]?\s*在职|目前在职/.test(compact)) profile.jobStatus = "在职";
+        if (/英语/.test(compact)) profile.language = "英语";
+        else if (/日语/.test(compact)) profile.language = "日语";
+        if (profile.language === "英语") {
+          if (/精通英语|英语精通/.test(compact)) profile.langLevel = "精通";
+          else if (/优秀的英语|英语优秀|流利|CET-?\s*6|英语六级|大学英语六级/.test(compact)) profile.langLevel = "熟练";
+          else if (/CET-?\s*4|英语四级|英语良好/.test(compact)) profile.langLevel = "良好";
         }
         const dutyAt = compact.search(/职责描述\s*[:：]/);
         if (dutyAt >= 0) {
           let duty = compact.slice(dutyAt).replace(/^职责描述\s*[:：]\s*/, "");
           const dutyEnd = duty.search(/技术概括|项目成就|开发环境|教育经历|专业技能/);
           if (dutyEnd > 20) duty = duty.slice(0, dutyEnd);
-          profile.duties = duty.replace(/\s+/g, " ").replace(/\s*([、，。；：）])/g, "$1").replace(/([、，。；：])\s+/g, "$1").replace(/（\s*/g, "\uFF08").trim();
+          profile.duties = duty.replace(/\s+/g, " ").replace(/\s*([、，。；：）])/g, "$1").replace(/([、，。；：])\s+/g, "$1").replace(/（\s*/g, "（").trim();
         }
         profile.city = cityFromCompany(profile.company);
         if (profile.title) profile.role = profile.title;
         if (profile.intent) profile.expectRole = profile.intent;
         const tradeHint = `${profile.title || ""} ${profile.intent || ""} ${profile.role || ""}`;
         if (!profile.industry && /iOS|Android|前端|后端|全栈|算法|开发|软件|工程师|程序员|测试|运维/.test(tradeHint)) {
-          profile.industry = "\u4E92\u8054\u7F51";
+          profile.industry = "互联网";
         }
         if (!profile.expectIndustry && profile.industry) profile.expectIndustry = profile.industry;
         if (!profile.expectCity && profile.city) profile.expectCity = profile.city;
@@ -1597,12 +1597,12 @@ ${normLabel(claim.field.label)}`;
           if (tag === "INPUT" || tag === "SELECT" || tag === "TEXTAREA" || el.getAttribute("contenteditable") === "true") {
             if (!visible(el)) return;
             if (honeypot(el)) {
-              push(el, { label: labelFor(el) || "\u672A\u547D\u540D", skip: "honeypot", silent: false, empty: true, options: [], control: "skip", required: false });
+              push(el, { label: labelFor(el) || "未命名", skip: "honeypot", silent: false, empty: true, options: [], control: "skip", required: false });
               return;
             }
             const type = (el.getAttribute("type") || "").toLowerCase();
             if (type === "hidden" || type === "password" || type === "submit" || type === "button" || type === "reset" || type === "image") {
-              if (type === "password") push(el, { label: labelFor(el) || "\u5BC6\u7801", skip: "password", silent: false, empty: true, options: [], control: "skip", required: false });
+              if (type === "password") push(el, { label: labelFor(el) || "密码", skip: "password", silent: false, empty: true, options: [], control: "skip", required: false });
               return;
             }
             const phoenixSelect = /phoenix-select__input/.test(String(el.className || ""));
@@ -1708,7 +1708,7 @@ ${normLabel(claim.field.label)}`;
             const label = labelFor(el);
             const skip = openQuestion(label) ? "open" : "richtext";
             push(el, {
-              label: label || "\u672A\u547D\u540D",
+              label: label || "未命名",
               skip,
               silent: false,
               empty: true,
@@ -1936,7 +1936,7 @@ ${sample}`) && fillable < 3;
           let bestScore = Infinity;
           Array.from(root.querySelectorAll("button, a, span, div")).forEach((node) => {
             const text = clean(node.innerText || node.textContent || "");
-            if (text !== "\u786E\u5B9A" && text !== "\u786E\u8BA4") return;
+            if (text !== "确定" && text !== "确认") return;
             const rect = node.getBoundingClientRect();
             const props = reactProps(node);
             const hasHandler = props && typeof props.onClick === "function";
@@ -2011,7 +2011,7 @@ ${sample}`) && fillable < 3;
             const fromCopy = write.copy ? scoreArrivalOption(write.copy, texts) : null;
             if (fromCopy) scored = fromCopy;
             else if (!write.copy || typeof arrivalDays !== "function" || arrivalDays(write.copy) == null) {
-              scored = scoreArrivalOption(write.optionText || "\u968F\u65F6\u5230\u5C97", texts) || scoreArrivalOption("\u968F\u65F6\u5230\u5C97", texts);
+              scored = scoreArrivalOption(write.optionText || "随时到岗", texts) || scoreArrivalOption("随时到岗", texts);
             }
           } else if (write.kind === "approx" && typeof scoreApproxOption === "function") {
             scored = scoreApproxOption(write.copy || write.optionText, texts, write.searches);
@@ -2339,11 +2339,11 @@ ${sample}`) && fillable < 3;
           }
           const guessed = write.kind === "approx" || write.kind === "city";
           if (!hit && ranged) hit = await scrollScore();
-          if (!hit && !guessed && !ranged) hit = await scrollFor(accept.concat(write.kind === "years" ? [`${write.search}\u5E74`] : []));
+          if (!hit && !guessed && !ranged) hit = await scrollFor(accept.concat(write.kind === "years" ? [`${write.search}年`] : []));
           for (let i = 0; i < searches.length && !hit; i += 1) {
             const typed = await typePopupSearch(el, searches[i]);
             if (!typed) break;
-            hit = yearHit(write) || findOpenOption(accept.concat([searches[i], `${searches[i]}\u5E74`, `${searches[i]}\u5E02`])) || scoredHit(write);
+            hit = yearHit(write) || findOpenOption(accept.concat([searches[i], `${searches[i]}年`, `${searches[i]}市`])) || scoredHit(write);
             if (!hit && guessed) hit = lookupChoice(searches[i]) || closestOption([searches[i]]);
             if (hit && !choiceOk(write, hit)) hit = null;
             if (!hit && Array.isArray(write.parents) && write.parents.length) {
@@ -2352,8 +2352,8 @@ ${sample}`) && fillable < 3;
                 await commitOption(parent);
                 await sleep(280);
                 if (write.search) await typePopupSearch(el, write.search);
-                hit = findOpenOption(accept.concat([write.search, `${write.search}\u5E02`])) || closestOption([write.search, `${write.search}\u5E02`]);
-                if (!hit) hit = await scrollFor(accept.concat([write.search, `${write.search}\u5E02`]));
+                hit = findOpenOption(accept.concat([write.search, `${write.search}市`])) || closestOption([write.search, `${write.search}市`]);
+                if (!hit) hit = await scrollFor(accept.concat([write.search, `${write.search}市`]));
               }
             }
           }
@@ -2370,13 +2370,13 @@ ${sample}`) && fillable < 3;
             await commitOption(hit);
             await sleep(240);
             if (write.search) await typePopupSearch(el, write.search);
-            const deeper = findOpenOption([write.search, `${write.search}\u5E02`]) || closestOption([write.search, `${write.search}\u5E02`]) || await scrollFor([write.search, `${write.search}\u5E02`]);
+            const deeper = findOpenOption([write.search, `${write.search}市`]) || closestOption([write.search, `${write.search}市`]) || await scrollFor([write.search, `${write.search}市`]);
             if (deeper && clean(deeper.innerText || deeper.textContent || "").indexOf(clean(write.search)) >= 0) hit = deeper;
             else hit = null;
           }
           if (!hit) {
             closePopup();
-            return { ok: false, reason: `\u4E0B\u62C9\u91CC\u6CA1\u6709\u300C${clean(write.optionText || write.copy || write.search)}\u300D` };
+            return { ok: false, reason: `下拉里没有「${clean(write.optionText || write.copy || write.search)}」` };
           }
           const picked = clean(hit.innerText || hit.textContent || "");
           let shown = phoenixShown(el, write.label);
@@ -2403,7 +2403,7 @@ ${sample}`) && fillable < 3;
           if (!acceptedShown(shown, childText || picked, write)) shown = await waitShown(el, childText || picked, write);
           let ok = acceptedShown(shown, childText || picked, write);
           if (!ok) closePopup();
-          if (!ok) return { ok: false, reason: "\u7F51\u9875\u6CA1\u6709\u63A5\u4F4F" };
+          if (!ok) return { ok: false, reason: "网页没有接住" };
           return { ok, optionText: shown || picked };
         }
         function pickerYear(picker) {
@@ -2457,7 +2457,7 @@ ${sample}`) && fillable < 3;
           return hit ? Number(hit[2]) : 0;
         }
         function monthCell(picker, month) {
-          const wants = [`${month}\u6708`, `${month < 10 ? `0${month}` : month}\u6708`];
+          const wants = [`${month}月`, `${month < 10 ? `0${month}` : month}月`];
           return findIn(picker, wants);
         }
         function findIn(root, wants) {
@@ -2527,7 +2527,7 @@ ${sample}`) && fillable < 3;
             await sleep(70);
             picker = document.querySelector(".phoenix-date-picker");
           }
-          if (!picker) return { ok: false, reason: "\u6CA1\u6709\u6253\u5F00\u65E5\u671F" };
+          if (!picker) return { ok: false, reason: "没有打开日期" };
           const year = Number(write.year) || 0;
           const month = Number(write.month) || 0;
           const day = Number(write.day) || 1;
@@ -2540,7 +2540,7 @@ ${sample}`) && fillable < 3;
             picker = document.querySelector(".phoenix-date-picker") || picker;
           }
           if (pickerYear(picker) !== year) {
-            const yearCell = findIn(picker, [String(year), `${year}\u5E74`]);
+            const yearCell = findIn(picker, [String(year), `${year}年`]);
             if (yearCell) {
               yearCell.click();
               await sleep(80);
@@ -2552,7 +2552,7 @@ ${sample}`) && fillable < 3;
             const cell = monthCell(picker, month);
             if (!cell) {
               closePopup();
-              return { ok: false, reason: "\u6CA1\u6709\u70B9\u5230\u6708\u4EFD" };
+              return { ok: false, reason: "没有点到月份" };
             }
             try {
               cell.click();
@@ -2576,7 +2576,7 @@ ${sample}`) && fillable < 3;
             const cell = dayCell(picker, day) || findIn(picker, [String(day)]);
             if (!cell) {
               closePopup();
-              return { ok: false, reason: "\u6CA1\u6709\u70B9\u5230\u65E5\u671F" };
+              return { ok: false, reason: "没有点到日期" };
             }
             try {
               cell.click();
@@ -2586,7 +2586,7 @@ ${sample}`) && fillable < 3;
           }
           const shown = dateShown(el);
           const monthText = String(month);
-          const ok = shown.includes(String(year)) && (shown.includes(`${monthText}\u6708`) || shown.includes(`/${monthText}`) || shown.includes(`-${monthText}`) || shown.includes(`.${monthText}`) || shown.includes(`-${monthText.padStart(2, "0")}`) || shown.includes(`/${monthText.padStart(2, "0")}`));
+          const ok = shown.includes(String(year)) && (shown.includes(`${monthText}月`) || shown.includes(`/${monthText}`) || shown.includes(`-${monthText}`) || shown.includes(`.${monthText}`) || shown.includes(`-${monthText.padStart(2, "0")}`) || shown.includes(`/${monthText.padStart(2, "0")}`));
           if (!ok) closePopup();
           return { ok, optionText: shown };
         }
@@ -2639,7 +2639,7 @@ ${sample}`) && fillable < 3;
                   if (nativeType === "month" && write.year && write.month) value2 = `${write.year}-${month}`;
                   else if (write.year && write.month && write.day) value2 = nativeType === "datetime-local" ? `${write.year}-${month}-${day}T00:00` : `${write.year}-${month}-${day}`;
                   if (!value2) {
-                    results.push({ id: write.id, ok: false, reason: "\u8D44\u6599\u91CC\u6CA1\u6709\u5177\u4F53\u65E5\u671F" });
+                    results.push({ id: write.id, ok: false, reason: "资料里没有具体日期" });
                     continue;
                   }
                   setValue(el, value2);
@@ -2656,7 +2656,7 @@ ${sample}`) && fillable < 3;
                   picked = await choosePhoenix(el, write);
                 } catch (_) {
                   closePopup();
-                  picked = { ok: false, reason: "\u4E0B\u62C9\u6CA1\u6709\u9009\u4E0A" };
+                  picked = { ok: false, reason: "下拉没有选上" };
                 }
                 results.push({
                   id: write.id,
@@ -2698,7 +2698,7 @@ ${sample}`) && fillable < 3;
                 closePopup();
               } catch (_) {
               }
-              results.push({ id: write && write.id, ok: false, reason: "\u6CA1\u6709\u586B\u4E0A" });
+              results.push({ id: write && write.id, ok: false, reason: "没有填上" });
             }
           }
           return results;
@@ -2834,7 +2834,7 @@ ${parts.call}`;
   var STORE_KEY = "profile";
   var HOST_ID = "gj-net-apply-host";
   var PANEL_LINK = "https://getjob.help/?src=net-apply&via=panel";
-  var FAIL_PDF = "\u65E0\u6CD5\u8BFB\u53D6\u8FD9\u4EFD PDF\uFF0C\u6362\u4E00\u4EFD\uFF0C\u6216\u6539\u6210\u624B\u52A8\u586B\u5199\u3002";
+  var FAIL_PDF = "无法读取这份 PDF，换一份，或改成手动填写。";
   function gmGet(key, fallback) {
     try {
       if (typeof GM_getValue === "function") return GM_getValue(key, fallback);
@@ -2882,14 +2882,14 @@ ${parts.call}`;
           return Object.assign({}, write, {
             optionText: picked,
             status: "check",
-            reason: `\u8D44\u6599\u5199\u300C${write.copy || write.optionText}\u300D\uFF0C\u9009\u4E86\u300C${picked}\u300D`
+            reason: `资料写「${write.copy || write.optionText}」，选了「${picked}」`
           });
         }
         if (write.status === "check") {
           return Object.assign({}, write, {
             optionText: picked || write.optionText,
             status: "check",
-            reason: write.reason || `\u9009\u4E86\u300C${picked || write.optionText}\u300D\uFF0C\u8BF7\u6838\u5BF9`
+            reason: write.reason || `选了「${picked || write.optionText}」，请核对`
           });
         }
         return write;
@@ -2898,7 +2898,7 @@ ${parts.call}`;
         id: write.id,
         key: write.key,
         status: "miss",
-        reason: back && back.reason || "\u7F51\u9875\u6CA1\u6709\u63A5\u4F4F",
+        reason: back && back.reason || "网页没有接住",
         label: write.label,
         copy: write.copy || "",
         fix: write.key || ""
@@ -2910,7 +2910,7 @@ ${parts.call}`;
     if (lib && typeof lib.getDocument === "function") return lib;
     return null;
   }
-  function ensurePdf() {
+  async function ensurePdf() {
     if (pdfApi()) return pdfApi();
     if (typeof globalThis.__gjLoadPdfWorker === "function") {
       globalThis.__gjLoadPdfWorker();
@@ -2920,18 +2920,23 @@ ${parts.call}`;
       globalThis.__gjLoadPdfLib();
       globalThis.__gjLoadPdfLib = null;
     }
-    return pdfApi();
+    if (pdfApi()) return pdfApi();
+    for (let i = 0; i < 20; i += 1) {
+      await new Promise((resolve) => setTimeout(resolve, 50));
+      if (pdfApi()) return pdfApi();
+    }
+    return null;
   }
   async function readPdf(file) {
     if (!file) return { ok: false, message: FAIL_PDF };
     const name = file.name || "";
     if (!/\.pdf$/i.test(name) && file.type !== "application/pdf") {
-      return { ok: false, message: "\u8BF7\u9009\u62E9 PDF" };
+      return { ok: false, message: "请选择 PDF" };
     }
     if (file.size > core.PDF_MAX_BYTES) {
       return { ok: false, message: core.limitMessage("read", false, true) };
     }
-    const pdfjs = ensurePdf();
+    const pdfjs = await ensurePdf();
     if (!pdfjs) return { ok: false, message: FAIL_PDF };
     let data;
     try {
@@ -3076,7 +3081,7 @@ ${parts.call}`;
         writeSaved(state.profile, state.sources);
         state.savedNote = true;
         const note = shadow && shadow.querySelector("[data-save-state]");
-        if (note) note.textContent = "\u5DF2\u81EA\u52A8\u4FDD\u5B58\u5728\u8FD9\u53F0\u7535\u8111\u3002";
+        if (note) note.textContent = "已自动保存在这台电脑。";
       }, 400);
     }
     function syncFromDom() {
@@ -3097,7 +3102,7 @@ ${parts.call}`;
         return `<textarea data-key="${field.key}" rows="3">${esc(value)}</textarea>`;
       }
       if (field.options) {
-        const options = ['<option value="">\u8BF7\u9009\u62E9</option>'].concat(field.options.map((item) => `<option value="${esc(item)}"${item === value ? " selected" : ""}>${esc(item)}</option>`));
+        const options = ['<option value="">请选择</option>'].concat(field.options.map((item) => `<option value="${esc(item)}"${item === value ? " selected" : ""}>${esc(item)}</option>`));
         return `<select data-key="${field.key}">${options.join("")}</select>`;
       }
       const placeholder = field.key === "birthday" ? core.DEFAULT_BIRTHDAY : field.placeholder || "";
@@ -3111,51 +3116,51 @@ ${parts.call}`;
         groups[bucket].push(Object.assign({ index }, row));
       });
       const rowHtml = (row) => {
-        const copy = row.copy ? `<em data-act="copy" data-row="${row.index}">\u590D\u5236</em>` : "";
-        const fix = row.fix ? `<em data-act="fix" data-fix="${esc(row.fix)}">\u53BB\u8865</em>` : "";
+        const copy = row.copy ? `<em data-act="copy" data-row="${row.index}">复制</em>` : "";
+        const fix = row.fix ? `<em data-act="fix" data-fix="${esc(row.fix)}">去补</em>` : "";
         const text = row.text || "";
-        return `<button type="button" class="hit" data-act="scroll" data-id="${esc(row.id)}"><b>${esc(row.label || "\u672A\u547D\u540D")}</b><span title="${esc(text)}">${esc(text)}</span>${copy}${fix}</button>`;
+        return `<button type="button" class="hit" data-act="scroll" data-id="${esc(row.id)}"><b>${esc(row.label || "未命名")}</b><span title="${esc(text)}">${esc(text)}</span>${copy}${fix}</button>`;
       };
       const group = (title, list) => list.length ? `<div class="bucket"><div class="group">${title}</div>${list.map(rowHtml).join("")}</div>` : "";
       const chip = (cls, title, count) => `<span class="chip ${cls}">${title} ${count}</span>`;
       return `<div class="result-card">
-      <div class="result-sum">${chip("ok", "\u5DF2\u586B", groups.filled.length)}${chip("check", "\u5F85\u6838\u5BF9", groups.check.length)}${chip("miss", "\u6CA1\u586B\u4E0A", groups.miss.length)}</div>
-      <div class="result-body">${group("\u5DF2\u586B", groups.filled)}${group("\u5F85\u6838\u5BF9", groups.check)}${group("\u6CA1\u586B\u4E0A", groups.miss)}</div>
+      <div class="result-sum">${chip("ok", "已填", groups.filled.length)}${chip("check", "待核对", groups.check.length)}${chip("miss", "没填上", groups.miss.length)}</div>
+      <div class="result-body">${group("已填", groups.filled)}${group("待核对", groups.check)}${group("没填上", groups.miss)}</div>
     </div>`;
     }
     function panelHtml() {
       const sections = core.SECTIONS.map((section) => {
         const fields = section.fields.map((field) => {
-          const hint = field.key === "idNo" ? '<p class="hint">\u53EA\u5B58\u5728\u8FD9\u53F0\u7535\u8111\u7684\u811A\u672C\u91CC\uFF0C\u4E0D\u4E0A\u4F20\u3002</p>' : "";
+          const hint = field.key === "idNo" ? '<p class="hint">只存在这台电脑的脚本里，不上传。</p>' : "";
           return `<label class="field"><span>${esc(field.label)}</span>${fieldControl(field)}${hint}</label>`;
         }).join("");
         const note = section.note ? `<p class="note">${esc(section.note)}</p>` : "";
         return `<section><h2>${esc(section.title)}</h2>${note}${fields}</section>`;
       }).join("");
-      const saveNote = state.savedNote ? "\u5DF2\u81EA\u52A8\u4FDD\u5B58\u5728\u8FD9\u53F0\u7535\u8111\u3002" : "\u4FEE\u6539\u4F1A\u81EA\u52A8\u4FDD\u5B58\u5728\u8FD9\u53F0\u7535\u8111\uFF0C\u4E0D\u4E0A\u4F20\u3002";
+      const saveNote = state.savedNote ? "已自动保存在这台电脑。" : "修改会自动保存在这台电脑，不上传。";
       const heightStyle = state.panelHeight ? ` style="height:${state.panelHeight}px;max-height:${state.panelHeight}px"` : "";
-      return `<div class="panel" role="dialog" aria-label="\u7F51\u7533\u81EA\u52A8\u586B\u5199"${heightStyle}>
-      <div class="resize-top" data-act="resize" title="\u6309\u4F4F\u5411\u4E0A\u62D6\uFF0C\u52A0\u5927\u663E\u793A\u533A\u57DF"></div>
-      <header data-act="resize"><strong>\u7F51\u7533\u81EA\u52A8\u586B\u5199</strong><button type="button" data-act="close">\u6536\u8D77</button></header>
+      return `<div class="panel" role="dialog" aria-label="网申自动填写"${heightStyle}>
+      <div class="resize-top" data-act="resize" title="按住向上拖，加大显示区域"></div>
+      <header data-act="resize"><strong>网申自动填写</strong><button type="button" data-act="close">收起</button></header>
       <div class="body">
-        <p class="lead">\u7528\u4E0A\u9762\u7684\u8D44\u6599\u586B\u5199\u4F60\u6B63\u5728\u770B\u7684\u8FD9\u4E00\u9875\u3002\u811A\u672C\u4E0D\u4EE3\u70B9\u63D0\u4EA4\u3002</p>
+        <p class="lead">用上面的资料填写你正在看的这一页。脚本不代点提交。</p>
         ${sections}
-        <label class="file">\u9009\u62E9\u6587\u5B57\u7248 PDF<input type="file" accept="application/pdf,.pdf" data-act="pdf"></label>
+        <label class="file">选择文字版 PDF<input type="file" accept="application/pdf,.pdf" data-act="pdf"></label>
         <p class="message" role="status">${esc(state.message)}</p>
         <p class="hint" data-save-state>${saveNote}</p>
         <div class="actions">
-          <button type="button" data-act="clear">\u6E05\u7A7A\u8D44\u6599</button>
-          <button type="button" data-act="fill">\u81EA\u52A8\u586B\u5199\u5F53\u524D\u9875\u9762</button>
+          <button type="button" data-act="clear">清空资料</button>
+          <button type="button" data-act="fill">自动填写当前页面</button>
         </div>
         <div class="results">${resultsHtml()}</div>
-        <p class="foot"><a href="${PANEL_LINK}" target="_blank" rel="noopener noreferrer">\u6253\u5F00 GetJob \u5B98\u7F51\u5373\u53EF\u76F4\u63A5\u4F53\u9A8C\uFF1A${PANEL_LINK}</a></p>
+        <p class="foot"><a href="${PANEL_LINK}" target="_blank" rel="noopener noreferrer">打开 GetJob 官网即可直接体验：${PANEL_LINK}</a></p>
       </div>
     </div>`;
     }
     function paint() {
       if (!shadow) return;
       state.painting = true;
-      shadow.innerHTML = `<style>${css()}</style>` + (state.open ? panelHtml() : '<button type="button" class="launcher" data-act="open">\u7F51\u7533\u586B\u5199</button>');
+      shadow.innerHTML = `<style>${css()}</style>` + (state.open ? panelHtml() : '<button type="button" class="launcher" data-act="open">网申填写</button>');
       state.painting = false;
       bind();
     }
@@ -3221,7 +3226,7 @@ ${parts.call}`;
           const row = state.rows[Number(el.getAttribute("data-row"))];
           if (!row || !row.copy) return;
           const done = () => {
-            state.message = "\u5DF2\u590D\u5236\u8D44\u6599\u539F\u6587\u3002";
+            state.message = "已复制资料原文。";
             const message = shadow.querySelector(".message");
             if (message) message.textContent = state.message;
           };
@@ -3271,13 +3276,13 @@ ${parts.call}`;
       state.sources = Object.assign({}, empty.sources);
       state.savedNote = false;
       state.rows = [];
-      state.message = "\u8D44\u6599\u5DF2\u6E05\u7A7A\u3002";
+      state.message = "资料已清空。";
       paint();
     }
     async function ingest(file) {
       if (state.busy) return;
       state.busy = true;
-      state.message = "\u6B63\u5728\u8BFB\u53D6 PDF";
+      state.message = "正在读取 PDF";
       paint();
       const read = await readPdf(file);
       state.busy = false;
@@ -3287,7 +3292,7 @@ ${parts.call}`;
         return;
       }
       if (core.meaningfulText(read.text).length < core.MIN_TEXT_CHARS) {
-        state.message = "\u8FD9\u4EFD PDF \u53BB\u6389\u7A7A\u767D\u540E\u4E0D\u8DB3 20 \u4E2A\u5B57\uFF0C\u50CF\u662F\u626B\u63CF\u4EF6\u6216\u56FE\u7247\uFF0C\u6CA1\u6709\u8BFB\u53D6\u3002\u6539\u6210\u624B\u52A8\u586B\u5199\u3002";
+        state.message = "这份 PDF 去掉空白后不足 20 个字，像是扫描件或图片，没有读取。改成手动填写。";
         paint();
         return;
       }
@@ -3296,7 +3301,7 @@ ${parts.call}`;
       state.profile = merged.profile;
       state.sources = merged.sources;
       writeNow();
-      state.message = "\u5DF2\u4ECE PDF \u5199\u5165\u5E76\u81EA\u52A8\u4FDD\u5B58\u3002\u6838\u5BF9\u540E\u70B9\u300C\u81EA\u52A8\u586B\u5199\u5F53\u524D\u9875\u9762\u300D\u3002";
+      state.message = "已从 PDF 写入并自动保存。核对后点「自动填写当前页面」。";
       paint();
     }
     async function onFill() {
@@ -3305,13 +3310,13 @@ ${parts.call}`;
       writeNow();
       const saved2 = readSaved();
       if (!core.filledKeys(saved2.profile).length) {
-        state.message = "\u4E0A\u9762\u8FD8\u662F\u7A7A\u7684\u3002\u5148\u5199\u8D44\u6599\uFF0C\u6216\u9009\u4E00\u4EFD PDF\uFF0C\u518D\u70B9\u300C\u81EA\u52A8\u586B\u5199\u5F53\u524D\u9875\u9762\u300D\u3002";
+        state.message = "上面还是空的。先写资料，或选一份 PDF，再点「自动填写当前页面」。";
         state.rows = [];
         paint();
         return;
       }
       state.busy = true;
-      state.message = "\u6B63\u5728\u586B\u5199\u2026";
+      state.message = "正在填写…";
       paint();
       let collected = null;
       try {
@@ -3321,21 +3326,21 @@ ${parts.call}`;
       }
       if (!collected) {
         state.busy = false;
-        state.message = "\u8FD9\u9875\u770B\u4E0D\u51FA\u662F\u62A5\u540D\u8868\uFF0C\u6CA1\u6709\u586B\u5199\u3002";
+        state.message = "这页看不出是报名表，没有填写。";
         paint();
         return;
       }
       const judged = core.classifyPage(location.href, collected.fields, !!collected.challenge);
       if (judged.challenge) {
         state.busy = false;
-        state.message = "\u8FD9\u9875\u9700\u8981\u9A8C\u8BC1\uFF0C\u6CA1\u6709\u586B\u5199\u3002";
+        state.message = "这页需要验证，没有填写。";
         state.rows = [];
         paint();
         return;
       }
       if (!judged.ok) {
         state.busy = false;
-        state.message = "\u8FD9\u9875\u770B\u4E0D\u51FA\u662F\u62A5\u540D\u8868\uFF0C\u6CA1\u6709\u586B\u5199\u3002";
+        state.message = "这页看不出是报名表，没有填写。";
         state.rows = [];
         paint();
         return;
@@ -3350,12 +3355,12 @@ ${parts.call}`;
       } catch (_) {
         applied = planned.writes.map((write) => Object.assign({}, write, {
           status: "miss",
-          reason: "\u6CA1\u6709\u586B\u4E0A"
+          reason: "没有填上"
         }));
       }
       state.rows = core.resultRows(collected.fields, saved2.profile, applied);
       state.busy = false;
-      state.message = "\u586B\u5B8C\u4E86\u3002\u8BF7\u81EA\u5DF1\u6838\u5BF9\uFF0C\u518D\u70B9\u62A5\u540D\u7AD9\u7684\u63D0\u4EA4\u3002";
+      state.message = "填完了。请自己核对，再点报名站的提交。";
       paint();
     }
     function css() {

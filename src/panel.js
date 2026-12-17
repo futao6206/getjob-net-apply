@@ -91,7 +91,7 @@ function pdfApi() {
   return null;
 }
 
-function ensurePdf() {
+async function ensurePdf() {
   if (pdfApi()) return pdfApi();
   if (typeof globalThis.__gjLoadPdfWorker === 'function') {
     globalThis.__gjLoadPdfWorker();
@@ -101,7 +101,13 @@ function ensurePdf() {
     globalThis.__gjLoadPdfLib();
     globalThis.__gjLoadPdfLib = null;
   }
-  return pdfApi();
+  if (pdfApi()) return pdfApi();
+  // Greasy Fork 那份把库注进页面，完成时间不一定赶在下一行。
+  for (let i = 0; i < 20; i += 1) {
+    await new Promise((resolve) => setTimeout(resolve, 50));
+    if (pdfApi()) return pdfApi();
+  }
+  return null;
 }
 
 async function readPdf(file) {
@@ -113,7 +119,7 @@ async function readPdf(file) {
   if (file.size > core.PDF_MAX_BYTES) {
     return { ok: false, message: core.limitMessage('read', false, true) };
   }
-  const pdfjs = ensurePdf();
+  const pdfjs = await ensurePdf();
   if (!pdfjs) return { ok: false, message: FAIL_PDF };
   let data;
   try {
